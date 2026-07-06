@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 170" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e8c873"/>
+      <stop offset="55%" stop-color="#c9a961"/>
+      <stop offset="100%" stop-color="#9c7c3f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- mark: mihrab arch -->
+  <g transform="translate(8,5)">
+    <path d="M30,140 L30,82 C30,40 48,12 72,12 C96,12 114,40 114,82 L114,140"
+          stroke="url(#goldGrad)" stroke-width="3.2" stroke-linecap="round"/>
+    <!-- inner arch echo -->
+    <path d="M44,140 L44,84 C44,52 56,28 72,28 C88,28 100,52 100,84 L100,140"
+          stroke="url(#goldGrad)" stroke-width="1.2" opacity="0.55"/>
+    <!-- rub el hizb (8-point star) — the mark used in Quran manuscripts to divide sections -->
+    <g transform="translate(72,76)">
+      <rect x="-16" y="-16" width="32" height="32" stroke="url(#goldGrad)" stroke-width="1.6"/>
+      <rect x="-16" y="-16" width="32" height="32" stroke="url(#goldGrad)" stroke-width="1.6" transform="rotate(45)"/>
+    </g>
+    <!-- base line -->
+    <line x1="20" y1="140" x2="124" y2="140" stroke="url(#goldGrad)" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+
+  <!-- wordmark -->
+  <g transform="translate(150,0)">
+    <text x="0" y="78" font-family="'Cormorant Garamond', Georgia, serif" font-size="44" letter-spacing="0.5"
+          fill="url(#goldGrad)" font-weight="600">Learning Faith</text>
+    <text x="0" y="78" dy="0" dx="0" transform="translate(360,0)" font-family="'Cormorant Garamond', Georgia, serif" font-size="44" letter-spacing="0.5"
+          fill="#f3ecd9" font-weight="500" font-style="italic">Connect</text>
+    <text x="2" y="104" font-family="'Jost', Arial, sans-serif" font-size="13.5" letter-spacing="4.5"
+          fill="#a89b7e">QUR'AN · ARABIC · URDU</text>
+  </g>
+</svg>

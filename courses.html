@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses — Learning Faith Connect</title>
+<meta name="description" content="Detailed Hifz, Nazara, Arabic, and Urdu course curricula at Learning Faith Connect.">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Amiri:wght@400;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme-mix.css">
+<style>
+  .course-block{ display:grid; gap:50px; align-items:start; padding:70px 0; border-bottom:1px solid var(--line-soft); }
+  .course-block:last-child{ border-bottom:none; }
+  @media (min-width:860px){ .course-block{ grid-template-columns:1fr 1.3fr; } }
+  .course-meta{ display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 22px; }
+  .course-meta span{
+    font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold);
+    border:1px solid var(--line); padding:7px 14px; border-radius:30px;
+  }
+  .curriculum li{ display:flex; gap:12px; padding:10px 0; border-bottom:1px solid var(--line-soft); font-size:14.5px; color:var(--muted); }
+  .curriculum li:last-child{ border-bottom:none; }
+  .curriculum li .n{ color:var(--gold); font-family:var(--font-display); font-size:16px; flex:none; }
+  .course-side{ background:var(--bg-card); border:1px solid var(--line); border-radius:90px 90px 6px 6px; padding:50px 32px 32px; text-align:center; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo"><img src="assets/logo.svg" alt="Learning Faith Connect"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html" class="active">Courses</a></li>
+      <li><a href="teachers.html">Teachers</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-gold">Book Free Trial</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <img class="hero-art" src="assets/hero-arch.svg" alt="">
+    <div class="container">
+      <span class="eyebrow center">Our Curriculum</span>
+      <h1>Courses</h1>
+      <p class="lede">Four programs, one purpose — building a lasting, correct relationship with the Qur'an and the languages that carry it.</p>
+    </div>
+  </section>
+
+  <!-- HIFZ -->
+  <section id="hifz" class="pattern-wrap pattern-gold">
+    <div class="container">
+      <div class="course-block reveal">
+        <div class="course-side">
+          <svg class="arch-finial" viewBox="0 0 30 30" style="position:static;margin:0 auto 14px;display:block;"><g stroke="#c9a961" stroke-width="1.4" fill="none"><rect x="6" y="6" width="18" height="18"/><rect x="6" y="6" width="18" height="18" transform="rotate(45 15 15)"/></g></svg>
+          <h3>Hifz</h3>
+          <p style="color:var(--muted);font-size:14px;margin-top:10px;">Qur'an Memorization Programme</p>
+          <a href="contact.html" class="btn btn-gold mt-large" style="width:100%;">Enroll in Hifz</a>
+        </div>
+        <div>
+          <span class="eyebrow">Programme 01</span>
+          <h2 style="margin-top:14px;">Hifz — Qur'an Memorization</h2>
+          <div class="course-meta">
+            <span>Ages 6+</span>
+            <span>1-on-1 Online</span>
+            <span>5–6 Days / Week</span>
+            <span>Ijazah Track</span>
+          </div>
+          <p style="color:var(--muted);">A complete memorization programme that prioritizes correct Tajweed from the very first verse, with structured daily revision so each portion is retained, not just recited once and forgotten.</p>
+          <ul class="curriculum mt-large">
+            <li><span class="n">01</span><span>Tajweed assessment and Nazara confirmation before memorization begins</span></li>
+            <li><span class="n">02</span><span>Daily new memorization portion, set to the student's individual pace</span></li>
+            <li><span class="n">03</span><span>Rotating Dawr (revision) cycle to protect previously memorized Juz</span></li>
+            <li><span class="n">04</span><span>Monthly progress reports shared directly with parents</span></li>
+            <li><span class="n">05</span><span>Ijazah preparation and certification recitation upon completion</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NAZARA -->
+  <section id="nazara" class="section-light pattern-wrap pattern-dark">
+    <div class="container">
+      <div class="course-block reveal">
+        <div class="course-side">
+          <svg class="arch-finial" viewBox="0 0 30 30" style="position:static;margin:0 auto 14px;display:block;"><g stroke="#c9a961" stroke-width="1.4" fill="none"><rect x="6" y="6" width="18" height="18"/><rect x="6" y="6" width="18" height="18" transform="rotate(45 15 15)"/></g></svg>
+          <h3>Nazara</h3>
+          <p style="color:var(--muted);font-size:14px;margin-top:10px;">Qur'an Reading &amp; Tajweed</p>
+          <a href="contact.html" class="btn btn-gold mt-large" style="width:100%;">Enroll in Nazara</a>
+        </div>
+        <div>
+          <span class="eyebrow">Programme 02</span>
+          <h2 style="margin-top:14px;">Nazara — Reading &amp; Tajweed</h2>
+          <div class="course-meta">
+            <span>Ages 4+</span>
+            <span>1-on-1 Online</span>
+            <span>3–5 Days / Week</span>
+            <span>Beginners Welcome</span>
+          </div>
+          <p style="color:var(--muted);">For students who are learning to read the Qur'an for the first time, or refining recitation already in progress. Every rule of Tajweed is taught with practice, not just theory.</p>
+          <ul class="curriculum mt-large">
+            <li><span class="n">01</span><span>Noorani Qaida — Arabic letters, sounds, and joining rules</span></li>
+            <li><span class="n">02</span><span>Qur'an reading practice with letter-by-letter correction</span></li>
+            <li><span class="n">03</span><span>Tajweed rules — Ghunnah, Qalqalah, rules of Noon and Meem, and more</span></li>
+            <li><span class="n">04</span><span>Fluency building through guided, repeated recitation</span></li>
+            <li><span class="n">05</span><span>Smooth transition pathway into the Hifz programme, if desired</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARABIC -->
+  <section id="arabic" class="pattern-wrap pattern-gold">
+    <div class="container">
+      <div class="course-block reveal">
+        <div class="course-side">
+          <svg class="arch-finial" viewBox="0 0 30 30" style="position:static;margin:0 auto 14px;display:block;"><g stroke="#c9a961" stroke-width="1.4" fill="none"><rect x="6" y="6" width="18" height="18"/><rect x="6" y="6" width="18" height="18" transform="rotate(45 15 15)"/></g></svg>
+          <h3>Arabic</h3>
+          <p style="color:var(--muted);font-size:14px;margin-top:10px;">Language &amp; Grammar</p>
+          <a href="contact.html" class="btn btn-gold mt-large" style="width:100%;">Enroll in Arabic</a>
+        </div>
+        <div>
+          <span class="eyebrow">Programme 03</span>
+          <h2 style="margin-top:14px;">Arabic — Language &amp; Grammar</h2>
+          <div class="course-meta">
+            <span>Kids &amp; Adults</span>
+            <span>1-on-1 Online</span>
+            <span>Flexible Schedule</span>
+            <span>3 Levels</span>
+          </div>
+          <p style="color:var(--muted);">Designed to build genuine comprehension of Arabic — not memorized phrases, but real reading, writing, and grammar that opens up the Qur'an and classical texts directly.</p>
+          <ul class="curriculum mt-large">
+            <li><span class="n">01</span><span>Foundational reading and writing for absolute beginners</span></li>
+            <li><span class="n">02</span><span>Vocabulary building through everyday and Qur'anic Arabic</span></li>
+            <li><span class="n">03</span><span>Nahw (grammar) and Sarf (morphology) for intermediate learners</span></li>
+            <li><span class="n">04</span><span>Conversational practice and comprehension exercises</span></li>
+            <li><span class="n">05</span><span>Advanced track for reading classical texts independently</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- URDU -->
+  <section id="urdu" class="section-light pattern-wrap pattern-dark">
+    <div class="container">
+      <div class="course-block reveal">
+        <div class="course-side">
+          <svg class="arch-finial" viewBox="0 0 30 30" style="position:static;margin:0 auto 14px;display:block;"><g stroke="#c9a961" stroke-width="1.4" fill="none"><rect x="6" y="6" width="18" height="18"/><rect x="6" y="6" width="18" height="18" transform="rotate(45 15 15)"/></g></svg>
+          <h3>Urdu</h3>
+          <p style="color:var(--muted);font-size:14px;margin-top:10px;">Reading, Writing &amp; Literature</p>
+          <a href="contact.html" class="btn btn-gold mt-large" style="width:100%;">Enroll in Urdu</a>
+        </div>
+        <div>
+          <span class="eyebrow">Programme 04</span>
+          <h2 style="margin-top:14px;">Urdu — Reading, Writing &amp; Literature</h2>
+          <div class="course-meta">
+            <span>Ages 5+</span>
+            <span>1-on-1 Online</span>
+            <span>Flexible Schedule</span>
+            <span>Native &amp; New Learners</span>
+          </div>
+          <p style="color:var(--muted);">A structured path through the Urdu script and language, for children raised abroad reconnecting with their heritage, or any adult learner starting fresh.</p>
+          <ul class="curriculum mt-large">
+            <li><span class="n">01</span><span>Urdu alphabet (Nastaliq script), sounds, and basic reading</span></li>
+            <li><span class="n">02</span><span>Sentence building, grammar, and everyday vocabulary</span></li>
+            <li><span class="n">03</span><span>Handwriting practice in proper Nastaliq style</span></li>
+            <li><span class="n">04</span><span>Reading short stories, poetry, and classic Urdu literature</span></li>
+            <li><span class="n">05</span><span>Conversational fluency for everyday and family communication</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner pattern-wrap pattern-gold">
+    <div class="container">
+      <span class="eyebrow center">Not Sure Where to Start?</span>
+      <h2>Book a Free Trial &amp; We'll Guide You</h2>
+      <p class="lede" style="margin:0 auto 32px;">Tell us about your child or your own learning goals, and we'll recommend the right starting point.</p>
+      <a href="contact.html" class="btn btn-gold">Book Your Free Trial Class</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo.svg" alt="Learning Faith Connect">
+        <p>An online academy teaching Qur'an Hifz and Nazara, Arabic and Urdu — one student at a time.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <a href="courses.html">Courses</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Programs</h5>
+        <a href="courses.html#hifz">Hifz</a>
+        <a href="courses.html#nazara">Nazara</a>
+        <a href="courses.html#arabic">Arabic</a>
+        <a href="courses.html#urdu">Urdu</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <span>info@learningfaithconnect.com</span>
+        <span><a href="tel:+919395849431"
+              style="text-decoration:none; color:#c9a961; display:inline-flex; align-items:center; margin-right:15px;">
+              <i class="fas fa-phone-alt" style="color:#c9a961; font-size:12px; margin-right:8px;"></i>
+              +91 9395849431
+            </a>
+          </span>
+          <span><a href="https://wa.me/919395849431" target="_blank" rel="noopener noreferrer"
+            style="text-decoration:none; color:#c9a961; display:inline-flex; align-items:center; margin-left:1px;">
+            <i class="fa-brands fa-whatsapp" style="color:#c9a961; font-size:18px; margin-right:8px;"></i>
+            WhatsApp
+          </a>
+          </span>
+        <span>Online — Worldwide</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Learning Faith Connect. All rights reserved.</span>
+      <span>Designed with sincerity and care.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

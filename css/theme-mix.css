@@ -1,0 +1,88 @@
+/* ============================================================
+   Theme Mix — additive rules for the dark/light hybrid homepage
+   Load AFTER style.css. Does not modify base tokens/components.
+   ============================================================ */
+
+:root{
+  --bg-light:   #f6f0e2;
+  --card-light: #efe6d1;
+  --text-dark:  #1c1710;
+  --muted-dark: #6f6047;
+  --line-dark:  rgba(28,23,16,0.14);
+}
+
+/* ---------- light section recolor ---------- */
+.section-light{ background:var(--bg-light); color:var(--text-dark); }
+.section-light h1, .section-light h2, .section-light h3, .section-light h4{ color:var(--text-dark); }
+.section-light p{ color:var(--muted-dark); }
+.section-light .eyebrow{ color:var(--gold-deep); }
+.section-light .eyebrow::before{ background:var(--gold-deep); }
+.section-light .section-head p{ color:var(--muted-dark); }
+
+.section-light .arch-card{ background:var(--card-light); border-color:var(--line-dark); }
+.section-light .arch-card:hover{ border-color:var(--gold-deep); }
+.section-light .arch-card h3{ color:var(--text-dark); }
+.section-light .arch-card p{ color:var(--muted-dark); }
+.section-light .arch-card .more{ color:var(--muted-dark); border-color:var(--line-dark); }
+.section-light .arch-card .more:hover{ color:var(--gold-deep); border-color:var(--gold-deep); }
+
+.section-light .stat .num{ color:var(--gold-deep); }
+.section-light .stat .label{ color:var(--muted-dark); }
+
+.section-light .testi-card{ background:var(--card-light); border-color:var(--line-dark); }
+.section-light .testi-card p.quote{ color:var(--text-dark); }
+.section-light .testi-name{ color:var(--gold-deep); }
+.section-light .testi-role{ color:var(--muted-dark); }
+
+.section-light .feature-row h4{ color:var(--text-dark); }
+.section-light .feature-row p{ color:var(--muted-dark); }
+
+.section-light .stage{ border-color:var(--line-dark); }
+.section-light .stage h4{ color:var(--text-dark); }
+.section-light .stage p{ color:var(--muted-dark); }
+.section-light .stage .num{ color:var(--gold-deep); }
+
+.section-light .divider .line{ background:linear-gradient(to right, transparent, var(--gold-deep)); }
+.section-light .divider .line.l{ background:linear-gradient(to left, transparent, var(--gold-deep)); }
+
+.section-light .btn-ghost{ border-color:var(--line-dark); color:var(--text-dark); }
+.section-light .btn-ghost:hover{ border-color:var(--gold-deep); color:var(--gold-deep); }
+
+/* ---------- premium repeating pattern overlays ---------- */
+.pattern-wrap{ position:relative; }
+.pattern-wrap::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background-repeat:repeat; background-size:170px;
+}
+.pattern-wrap > .container{ position:relative; z-index:1; }
+.pattern-gold::before{ background-image:url('../assets/pattern-gold.svg'); opacity:0.09; }
+.pattern-dark::before{ background-image:url('../assets/pattern-dark.svg'); opacity:0.05; }
+
+/* ---------- hero decorative arch artwork ---------- */
+.hero{ overflow:hidden; }
+.hero-art{
+  position:absolute; top:-30px; left:50%; transform:translateX(-50%);
+  width:min(1000px,150%); pointer-events:none; z-index:0;
+  -webkit-mask-image:linear-gradient(to bottom, black 55%, transparent 92%);
+  mask-image:linear-gradient(to bottom, black 55%, transparent 92%);
+}
+.hero > .container{ position:relative; z-index:1; }
+
+/* ---------- soft seam between stacked light/dark sections ---------- */
+.section-light + section:not(.section-light),
+section:not(.section-light) + .section-light{
+  border-top:1px solid var(--line-dark);
+}
+
+/* ---------- courses page: light-section overrides ---------- */
+.section-light .course-meta span{ border-color:var(--line-dark); color:var(--gold-deep); }
+.section-light .curriculum li{ border-color:var(--line-dark); color:var(--muted-dark); }
+.section-light .curriculum li .n{ color:var(--gold-deep); }
+.section-light .course-block > div > p{ color:var(--muted-dark); }
+.section-light .course-side h3{ color:var(--ivory); }
+.section-light .course-side p{ color:var(--muted); }
+
+/* ---------- contact page: light-section overrides ---------- */
+.section-light .info-card{ border-color:var(--line-dark); }
+.section-light .info-card p{ color:var(--muted-dark); }
+.section-light .info-card h4{ color:var(--text-dark); }

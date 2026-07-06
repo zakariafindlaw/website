@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Learning Faith Connect</title>
+<meta name="description" content="Book a free trial class or get in touch with Learning Faith Connect.">
+<link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Amiri:wght@400;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme-mix.css">
+<style>
+  .contact-grid{ display:grid; gap:60px; }
+  @media (min-width:900px){ .contact-grid{ grid-template-columns:1fr 1.3fr; } }
+  .contact-panel{ background:var(--bg-card); border:1px solid var(--line); border-radius:24px; padding:42px; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="nav-logo"><img src="assets/logo.svg" alt="Learning Faith Connect"></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="teachers.html">Teachers</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-gold">Book Free Trial</a>
+    </div>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <img class="hero-art" src="assets/hero-arch.svg" alt="">
+    <div class="container">
+      <span class="eyebrow center">Get In Touch</span>
+      <h1>Book Your Free Trial Class</h1>
+      <p class="lede">Tell us a little about your learning goals and we'll match you with the right teacher and programme.</p>
+    </div>
+  </section>
+
+  <section class="section-light pattern-wrap pattern-dark">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div>
+          <span class="eyebrow">Reach Us Directly</span>
+          <h2 style="margin:16px 0 28px;">Contact Information</h2>
+
+          <div class="info-card">
+            <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="#c9a961" stroke-width="1.4"><path d="M4 6h16v12H4z"/><path d="M4 6l8 7 8-7"/></svg>
+            <div><h4>Email</h4><p>info@learningfaithconnect.com</p></div>
+          </div>
+          <div class="info-card">
+            <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="#c9a961" stroke-width="1.4"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2C9.5 21 3 14.5 3 6a2 2 0 012-2z"/></svg>
+            <div><h4>Phone / WhatsApp</h4><p><a href="tel:+919395849431">9395849431</a></p></div>
+          </div>
+          <div class="info-card">
+            <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="#c9a961" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z"/></svg>
+            <div><h4>Where We Teach</h4><p>Fully online — students join us from around the world</p></div>
+          </div>
+          <div class="info-card">
+            <svg class="mark" viewBox="0 0 24 24" fill="none" stroke="#c9a961" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+            <div><h4>Response Time</h4><p>We reply to all enquiries within 24 hours</p></div>
+          </div>
+        </div>
+
+        <div class="contact-panel">
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="form-grid two">
+                <div>
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                <div>
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" required>
+                </div>
+              </div>
+              <div class="form-grid two">
+                <div>
+                  <label for="phone">Phone / WhatsApp</label>
+                  <input type="tel" id="phone" name="phone">
+                </div>
+                <div>
+                  <label for="course">Programme of Interest</label>
+                  <select id="course" name="course" required>
+                    <option value="">Select a programme</option>
+                    <option value="hifz">Hifz — Qur'an Memorization</option>
+                    <option value="nazara">Nazara — Reading &amp; Tajweed</option>
+                    <option value="arabic">Arabic Language</option>
+                    <option value="urdu">Urdu Language</option>
+                    <option value="not-sure">Not sure yet</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="age">Student's Age</label>
+                <input type="text" id="age" name="age" placeholder="e.g. 8 years old, or Adult">
+              </div>
+              <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us about your learning goals, preferred days/times, and time zone." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-gold" style="width:100%;">Request Free Trial Class</button>
+              <p id="form-status" role="status"></p>
+              <p class="form-note">This is a static page, so messages aren't sent automatically yet. Connect this form to a service like Formspree or Hostinger's form/email tool to start receiving enquiries directly — see js/script.js for a note on how.</p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo.svg" alt="Learning Faith Connect">
+        <p>An online academy teaching Qur'an Hifz and Nazara, Arabic and Urdu — one student at a time.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <a href="courses.html">Courses</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h5>Programs</h5>
+        <a href="courses.html#hifz">Hifz</a>
+        <a href="courses.html#nazara">Nazara</a>
+        <a href="courses.html#arabic">Arabic</a>
+        <a href="courses.html#urdu">Urdu</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <span>info@learningfaithconnect.com</span>
+        <span><a href="tel:+919395849431"
+              style="text-decoration:none; color:#c9a961; display:inline-flex; align-items:center; margin-right:15px;">
+              <i class="fas fa-phone-alt" style="color:#c9a961; font-size:12px; margin-right:8px;"></i>
+              +91 9395849431
+            </a>
+          </span>
+          <span><a href="https://wa.me/919395849431" target="_blank" rel="noopener noreferrer"
+            style="text-decoration:none; color:#c9a961; display:inline-flex; align-items:center; margin-left:1px;">
+            <i class="fa-brands fa-whatsapp" style="color:#c9a961; font-size:18px; margin-right:8px;"></i>
+            WhatsApp
+          </a>
+          </span>
+        <span>Online — Worldwide</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Learning Faith Connect. All rights reserved.</span>
+      <span>Designed with sincerity and care.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

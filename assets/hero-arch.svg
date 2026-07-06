@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" fill="none">
+  <defs>
+    <linearGradient id="heroGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e8c873" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#c9a961" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+
+  <!-- flanking swoosh lines -->
+  <path d="M-40,600 C180,520 260,560 320,560" stroke="url(#heroGold)" stroke-width="1.4"/>
+  <path d="M1040,600 C820,520 740,560 680,560" stroke="url(#heroGold)" stroke-width="1.4"/>
+
+  <!-- small corner stars -->
+  <g transform="translate(140,150)" stroke="url(#heroGold)" stroke-width="1.1" fill="none">
+    <rect x="-16" y="-16" width="32" height="32"/>
+    <rect x="-16" y="-16" width="32" height="32" transform="rotate(45)"/>
+  </g>
+  <g transform="translate(860,150)" stroke="url(#heroGold)" stroke-width="1.1" fill="none">
+    <rect x="-16" y="-16" width="32" height="32"/>
+    <rect x="-16" y="-16" width="32" height="32" transform="rotate(45)"/>
+  </g>
+
+  <!-- outer arch -->
+  <path d="M320,560 L320,260 C320,140 420,60 500,60 C580,60 680,140 680,260 L680,560"
+        stroke="url(#heroGold)" stroke-width="2.2"/>
+  <!-- inner echo arch -->
+  <path d="M352,560 L352,270 C352,165 428,96 500,96 C572,96 648,165 648,270 L648,560"
+        stroke="url(#heroGold)" stroke-width="1"/>
+
+  <!-- base line -->
+  <line x1="260" y1="560" x2="740" y2="560" stroke="url(#heroGold)" stroke-width="1.6"/>
+</svg>
